@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>良辰 · 主页</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;background:#f6efe6;color:#2b2622;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:12vh 20px 40px}
+main{max-width:640px;width:100%}
+.host{font-size:13px;letter-spacing:.08em;color:#c0623b;text-transform:lowercase}
+h1{font-size:clamp(32px,7vw,52px);margin:10px 0 14px;line-height:1.15}
+.sub{font-size:17px;opacity:.75;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-top:44px}
+.card{background:#fff;border-radius:14px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card h3{font-size:17px;margin-bottom:6px;color:#c0623b}
+.card p{font-size:14px;opacity:.6}
+footer{margin-top:auto;padding-top:60px;font-size:13px;opacity:.5}
+</style></head>
+<body><main><span class="host">chen.wwxx.uk</span><h1>你好，我是良辰。</h1><p class="sub">写点字，折腾点小东西，记录一些日常。</p>
+<div class="grid"><div class="card"><h3>随笔</h3><p>即将更新</p></div><div class="card"><h3>小工具</h3><p>即将更新</p></div><div class="card"><h3>联系</h3><p>即将更新</p></div></div></main>
+<footer>© <span id="y"></span> 良辰</footer>
+<script>document.getElementById("y").textContent=new Date().getFullYear()</script>
+</body></html>
